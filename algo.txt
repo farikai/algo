@@ -1,0 +1,54 @@
+1. Algorithm to find the LENGTH of the sentence
+BEGIN
+
+Initialize: length := 0
+Read character
+REPEAT:
+
+Add 1 to length
+Read next character
+UNTIL character = '.'
+
+
+Display "Length: " + length
+END
+
+
+2. Algorithm to count the NUMBER OF WORDS
+BEGIN
+
+Initialize: wordCount := 1
+Read character
+REPEAT:
+
+IF character = ' ' THEN
+
+Add 1 to wordCount
+
+
+Read next character
+UNTIL character = '.'
+
+
+Display "Words: " + wordCount
+END
+
+
+3. Algorithm to count the NUMBER OF VOWELS
+BEGIN
+
+Initialize: vowelCount := 0
+Read character
+REPEAT:
+
+IF character = 'a' OR character = 'e' OR character = 'i' OR character = 'o' OR character = 'u' OR character = 'A' OR character = 'E' OR character = 'I' OR character = 'O' OR character = 'U' THEN
+
+Add 1 to vowelCount
+
+
+Read next character
+UNTIL character = '.'
+
+
+Display "Vowels: " + vowelCount
+END
